@@ -1,4 +1,4 @@
-# Small Business Funding Finder (Temple SBDC)
+# Small Business Funding Finder 
 
 A self-updating list of grants, tax credits and forgivable loans for Philadelphia small businesses.
 
