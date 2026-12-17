@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Philadelphia Small Business Funding Finder</title>
+<style>
+  :root {
+    --ink: #1d1d1f; --muted: #5f6368; --line: #e3e3e6; --bg: #f7f7f8; --card: #fff;
+    --cherry: #9d2235; --cherry-soft: #f6e7ea; --green: #1e7a46; --green-soft: #e4f3ea;
+    --amber: #8a5a00; --amber-soft: #fbf0d9; --blue: #1f5aa6; --blue-soft: #e5eefb;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
+  header { background: var(--cherry); color: #fff; padding: 28px 20px 22px; }
+  header .wrap, main { max-width: 1040px; margin: 0 auto; }
+  h1 { margin: 0 0 4px; font-size: 26px; letter-spacing: -0.01em; }
+  header p { margin: 0; opacity: .88; }
+  main { padding: 20px; }
+  .controls { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: grid; gap: 12px; }
+  @media (min-width: 800px) and (min-height: 700px) { .controls { position: sticky; top: 0; z-index: 2; } }
+  input[type=search] { width: 100%; padding: 11px 14px; font-size: 16px; border: 1px solid var(--line); border-radius: 8px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .row label.grp { font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; min-width: 52px; }
+  .chip { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer; }
+  .chip[aria-pressed=true] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  select { padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line); font-size: 13px; background: #fff; }
+  .toggle { font-size: 13px; display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+  .summary { color: var(--muted); font-size: 13px; margin: 14px 2px 8px; }
+  .grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+  .card h2 { font-size: 16px; margin: 0; line-height: 1.3; }
+  .card h2 a { color: inherit; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .funder { color: var(--muted); font-size: 13px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-size: 11.5px; font-weight: 600; padding: 2px 8px; border-radius: 6px; background: #f0f0f2; color: #3c4043; }
+  .tag.verified { background: var(--green-soft); color: var(--green); }
+  .tag.auto { background: var(--amber-soft); color: var(--amber); }
+  .tag.new { background: var(--blue-soft); color: var(--blue); }
+  .tag.Open { background: var(--green-soft); color: var(--green); }
+  .tag.Closed { background: var(--cherry-soft); color: var(--cherry); }
+  dl { margin: 0; display: grid; grid-template-columns: 84px 1fr; gap: 4px 10px; font-size: 13.5px; }
+  dt { color: var(--muted); }
+  dd { margin: 0; }
+  .amount { font-weight: 600; }
+  .summary-text { font-size: 13.5px; color: #3c4043; }
+  .more { font-size: 13px; color: var(--blue); background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
+  .card .go { margin-top: auto; font-size: 13.5px; font-weight: 600; color: var(--cherry); text-decoration: none; }
+  .empty { text-align: center; padding: 40px; color: var(--muted); }
+  details.sources { margin-top: 28px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  details.sources summary { cursor: pointer; font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 10px; }
+  th, td { text-align: left; padding: 7px 6px; border-top: 1px solid var(--line); vertical-align: top; }
+  .flag { color: var(--amber); font-weight: 600; }
+  .bad { color: var(--cherry); font-weight: 600; }
+  footer { max-width: 1040px; margin: 0 auto; padding: 8px 20px 40px; color: var(--muted); font-size: 12.5px; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Small Business Funding Finder</h1>
+  <p>Grants, tax credits and forgivable loans for Philadelphia businesses · Temple University SBDC</p>
+</div></header>
+
+<main>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search: e.g. storefront, hiring, manufacturing, energy…" aria-label="Search programs">
+    <div class="row"><label class="grp">Type</label><span id="types" class="row"></span></div>
+    <div class="row"><label class="grp">Level</label><span id="levels" class="row"></span></div>
+    <div class="row">
+      <label class="toggle"><input type="checkbox" id="hideClosed" checked> Hide closed</label>
+      <label class="toggle"><input type="checkbox" id="verifiedOnly"> Hand-checked only</label>
+      <label class="toggle">Sort
+        <select id="sort">
+          <option value="deadline">Deadline (soonest)</option>
+          <option value="amount">Amount (largest)</option>
+          <option value="new">Newest found</option>
+          <option value="name">Name</option>
+        </select>
+      </label>
+    </div>
+  </div>
+
+  <div class="summary" id="summary">Loading…</div>
+  <div class="grid" id="grid"></div>
+
+  <details class="sources">
+    <summary>Sources and last check</summary>
+    <p style="font-size:13px;color:var(--muted);margin:8px 0 0">Every source is checked weekly. "Page changed" means a watched page was edited since the last check — open it for new rounds or rule changes.</p>
+    <table><thead><tr><th>Source</th><th>Level</th><th>Status</th><th>Programs</th><th>Last OK</th></tr></thead><tbody id="sources"></tbody></table>
+  </details>
+</main>
+
+<footer id="foot">
+  Hand-checked programs were confirmed by SBDC staff. Auto-found programs are pulled from official pages by a weekly script and may be incomplete — always open the official link before advising a client. Amounts and deadlines change.
+</footer>
+
+<script>
+const TYPES = ["Grant", "Tax credit", "Forgivable loan", "Loan", "R&D funding"];
+const LEVELS = ["City", "State", "Federal", "Private"];
+const state = { q: "", types: new Set(), levels: new Set(), hideClosed: true, verifiedOnly: false, sort: "deadline" };
+let data = { programs: [], sources: [] };
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const fmtDate = iso => iso ? new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : "";
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "#";
+
+function chips(el, values, set) {
+  el.innerHTML = "";
+  values.forEach(v => {
+    const b = document.createElement("button");
+    b.className = "chip"; b.textContent = v; b.setAttribute("aria-pressed", "false");
+    b.onclick = () => { set.has(v) ? set.delete(v) : set.add(v); b.setAttribute("aria-pressed", set.has(v)); render(); };
+    el.appendChild(b);
+  });
+}
+
+function matches(p) {
+  if (state.types.size && !state.types.has(p.type)) return false;
+  if (state.levels.size && !state.levels.has(p.level)) return false;
+  if (state.hideClosed && p.status === "Closed") return false;
+  if (state.verifiedOnly && !p.verified) return false;
+  if (state.q) {
+    const hay = [p.name, p.funder, p.summary, p.eligibility, p.amount_text, p.type, p.source].join(" ").toLowerCase();
+    return state.q.toLowerCase().split(/\s+/).every(w => hay.includes(w));
+  }
+  return true;
+}
+
+function sorted(list) {
+  const by = {
+    deadline: (a, b) => (a.deadline || "9999") .localeCompare(b.deadline || "9999"),
+    amount: (a, b) => (b.amount_max || 0) - (a.amount_max || 0),
+    new: (a, b) => (b.first_seen || "").localeCompare(a.first_seen || ""),
+    name: (a, b) => a.name.localeCompare(b.name),
+  }[state.sort];
+  return [...list].sort(by);
+}
+
+function card(p) {
+  const deadline = p.deadline ? fmtDate(p.deadline) + (p.deadline_text ? ` — ${esc(p.deadline_text)}` : "") : esc(p.deadline_text || "Not listed — check link");
+  const summary = esc(p.summary);
+  const long = summary.length > 180;
+  return `<article class="card">
+    <div class="tags">
+      <span class="tag">${esc(p.type)}</span><span class="tag">${esc(p.level)}</span>
+      <span class="tag ${esc(p.status.split(" ")[0])}">${esc(p.status)}</span>
+      ${p.verified ? '<span class="tag verified">Hand-checked</span>' : '<span class="tag auto">Auto-found</span>'}
+      ${p.is_new ? '<span class="tag new">New</span>' : ""}
+    </div>
+    <h2><a href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">${esc(p.name)}</a></h2>
+    ${p.funder ? `<div class="funder">${esc(p.funder)}</div>` : ""}
+    <dl>
+      <dt>Amount</dt><dd class="amount">${esc(p.amount_text) || "Not listed"}</dd>
+      <dt>Deadline</dt><dd>${deadline}</dd>
+      ${p.eligibility ? `<dt>Who</dt><dd>${esc(p.eligibility)}</dd>` : ""}
+    </dl>
+    ${summary ? `<div class="summary-text" data-full="${summary}">${long ? summary.slice(0, 180) + "…" : summary}</div>${long ? '<button class="more">Show more</button>' : ""}` : ""}
+    <a class="go" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">Official page →</a>
+  </article>`;
+}
+
+function render() {
+  const list = sorted(data.programs.filter(matches));
+  const grid = document.getElementById("grid");
+  grid.innerHTML = list.length ? list.map(card).join("") : '<div class="empty">No programs match these filters.</div>';
+  grid.querySelectorAll(".more").forEach(btn => btn.onclick = () => {
+    const t = btn.previousElementSibling; t.textContent = t.dataset.full; btn.remove();
+  });
+  const updated = data.generated_at ? new Date(data.generated_at).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }) : "—";
+  document.getElementById("summary").textContent = `${list.length} of ${data.programs.length} programs · updated ${updated}`;
+}
+
+function renderSources() {
+  document.getElementById("sources").innerHTML = (data.sources || []).map(s => {
+    let st = esc(s.status || "—");
+    if (s.status === "failed") st = `<span class="bad">Failed — showing last good data</span>`;
+    else if (s.last_changed && s.last_changed === s.last_ok) st = `<span class="flag">Page changed</span>`;
+    return `<tr><td><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a></td><td>${esc(s.level)}</td><td>${st}</td><td>${s.count ?? ""}</td><td>${fmtDate(s.last_ok)}</td></tr>`;
+  }).join("");
+}
+
+chips(document.getElementById("types"), TYPES, state.types);
+chips(document.getElementById("levels"), LEVELS, state.levels);
+document.getElementById("q").oninput = e => { state.q = e.target.value.trim(); render(); };
+document.getElementById("hideClosed").onchange = e => { state.hideClosed = e.target.checked; render(); };
+document.getElementById("verifiedOnly").onchange = e => { state.verifiedOnly = e.target.checked; render(); };
+document.getElementById("sort").onchange = e => { state.sort = e.target.value; render(); };
+
+fetch("programs.json", { cache: "no-store" })
+  .then(r => r.json())
+  .then(d => { data = d; render(); renderSources(); })
+  .catch(() => { document.getElementById("summary").textContent = "Couldn't load programs.json."; });
+</script>
+</body>
+</html>

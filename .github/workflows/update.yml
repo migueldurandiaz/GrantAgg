@@ -1,0 +1,46 @@
+name: Weekly funding update
+
+on:
+  schedule:
+    - cron: "0 11 * * 1"   # Mondays 11:00 UTC (6 or 7 AM Eastern)
+  workflow_dispatch:        # "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: funding-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Pull every source
+        run: python -m scraper.run
+
+      - name: Commit updated data
+        run: |
+          git config user.name "funding-bot"
+          git config user.email "funding-bot@users.noreply.github.com"
+          git add docs/programs.json
+          if git diff --cached --quiet; then
+            echo "No changes this week."
+          else
+            git commit -m "Weekly funding update $(date -u +%Y-%m-%d)"
+            git push
+          fi

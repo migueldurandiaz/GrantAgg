@@ -1,0 +1,166 @@
+# Hand-checked programs. These show on the site with a "Verified" badge and
+# always appear, even if a scraper breaks. Edit here when a program changes.
+# Checked December 2026 — re-check amounts and dates before each new year.
+#
+# Fields: name, funder, level, type, amount_text, deadline (YYYY-MM-DD or blank),
+# deadline_text, eligibility, summary, url, checked
+
+programs:
+  - name: Philadelphia Small Business Catalyst Fund
+    funder: City of Philadelphia, Department of Commerce
+    level: City
+    type: Grant
+    amount_text: "$10,000 – $50,000"
+    deadline_text: "Interest form; rolls out in phases"
+    eligibility: "Located in Philadelphia; current on City taxes or on an approved payment agreement; growth-ready business."
+    summary: "Direct capital to help growth-minded small businesses scale operations, increase capacity, and expand."
+    url: https://www.phila.gov/programs/the-catalyst-fund/
+    checked: 2026-12-16
+
+  - name: Boost Your Business
+    funder: City of Philadelphia Commerce + PIDC
+    level: City
+    type: Forgivable loan
+    amount_text: "$50,000 forgivable loans (about 20 businesses per round)"
+    deadline_text: "Annual round; 2026 round closed Aug 31, 2026"
+    eligibility: "Established Philadelphia businesses ready to expand; requires a business growth plan and 2-year operating projections."
+    summary: "Forgivable loans for established businesses with a concrete growth plan."
+    url: https://www.phila.gov/2026-06-08-city-launches-latest-round-of-boost-your-business-program/
+    checked: 2026-12-16
+
+  - name: Storefront Improvement Program
+    funder: City of Philadelphia, Department of Commerce
+    level: City
+    type: Grant
+    amount_text: "Matching reimbursement for storefront upgrades (maximum raised in 2026 — check page)"
+    deadline_text: "Rolling"
+    eligibility: "Businesses and property owners on eligible commercial corridors."
+    summary: "Reimburses part of the cost of exterior improvements such as masonry, painting, windows, signage and lighting."
+    url: https://www.phila.gov/departments/department-of-commerce/for-businesses/financial-support/
+    checked: 2026-12-16
+
+  - name: Business Security Camera Program
+    funder: City of Philadelphia, Department of Commerce
+    level: City
+    type: Grant
+    amount_text: "Up to $3,000 (matching)"
+    deadline_text: "Rolling"
+    eligibility: "Philadelphia businesses and property owners installing exterior security cameras."
+    summary: "Matching funds toward exterior security camera installation."
+    url: https://www.phila.gov/departments/department-of-commerce/for-businesses/financial-support/
+    checked: 2026-12-16
+
+  - name: Merchants Fund Stabilization Grant
+    funder: The Merchants Fund
+    level: City
+    type: Grant
+    amount_text: "Up to $10,000"
+    deadline_text: "Two grant cycles per year"
+    eligibility: "Philadelphia small businesses facing challenges to stability or growth; see eligibility checklist."
+    summary: "One-time grants for specific projects or assets that stabilize or grow the business."
+    url: https://merchantsfund.org/grants/stabilization/
+    checked: 2026-12-16
+
+  - name: Job Creation Tax Credit (Philadelphia)
+    funder: City of Philadelphia, Department of Revenue
+    level: City
+    type: Tax credit
+    amount_text: "$5,000 per job created, or 2% of annual wages"
+    deadline_text: "Apply through the Philadelphia Tax Center"
+    eligibility: "Businesses that increase jobs in Philadelphia; must keep operations in the city for 5 years or repay the credit."
+    summary: "Credit against BIRT for businesses that add jobs in Philadelphia."
+    url: https://www.phila.gov/services/payments-assistance-taxes/taxes/tax-credits/business-tax-credits/job-creation-tax-credit/
+    checked: 2026-12-16
+
+  - name: Jump Start Philadelphia
+    funder: City of Philadelphia, Department of Revenue
+    level: City
+    type: Tax credit
+    amount_text: "0% BIRT and Net Profits Tax for first 2 years, plus exempt license fees"
+    deadline_text: "For new businesses"
+    eligibility: "New businesses that hire at least three full-time, non-family employees working in Philadelphia."
+    summary: "Two years of zero city business income taxes for qualifying new businesses."
+    url: https://www.phila.gov/departments/department-of-revenue/programs/for-businesses/
+    checked: 2026-12-16
+
+  - name: Sustainable Jump Start
+    funder: City of Philadelphia, Department of Revenue
+    level: City
+    type: Tax credit
+    amount_text: "0% BIRT and Net Profits Tax for new sustainable businesses"
+    deadline_text: "For new businesses"
+    eligibility: "New businesses certified as sustainable that commit to hiring at least two full-time, non-family employees in Philadelphia."
+    summary: "Jump Start version for certified sustainable businesses, with a lower hiring requirement."
+    url: https://www.phila.gov/departments/department-of-revenue/programs/for-businesses/
+    checked: 2026-12-16
+
+  - name: Community Development Corporation (CDC) Tax Credit
+    funder: City of Philadelphia, Department of Revenue
+    level: City
+    type: Tax credit
+    amount_text: "$100,000 per year against BIRT"
+    deadline: 2027-01-15
+    deadline_text: "Due mid-January each year (check the notice for the exact date)"
+    eligibility: "Businesses that sponsor a qualifying community development organization; renew annually."
+    summary: "BIRT credit for businesses that make qualifying contributions to a CDC."
+    url: https://www.phila.gov/services/payments-assistance-taxes/taxes/tax-credits/business-tax-credits/community-development-corporation-cdc-tax-credit/
+    checked: 2026-12-16
+
+  - name: Distressed Business Tax Credit
+    funder: City of Philadelphia, Department of Revenue
+    level: City
+    type: Tax credit
+    amount_text: "20% of lost sales, up to $20,000"
+    deadline: 2027-04-15
+    deadline_text: "Typically April 15 for the prior year"
+    eligibility: "Businesses that lost 10%+ of net income and receipts at a location where a public works project blocked access for 30+ days."
+    summary: "Compensates businesses hurt by city, state, SEPTA, PGW or federal construction projects."
+    url: https://www.phila.gov/services/payments-assistance-taxes/taxes/tax-credits/business-tax-credits/
+    checked: 2026-12-16
+
+  - name: Philadelphia Re-Entry Program (PREP) Tax Credit
+    funder: City of Philadelphia, Department of Revenue
+    level: City
+    type: Tax credit
+    amount_text: "See program page"
+    deadline_text: "Apply through the Philadelphia Tax Center"
+    eligibility: "Businesses that employ someone returning to work after incarceration, or on parole or probation."
+    summary: "Credit for hiring returning citizens."
+    url: https://www.phila.gov/services/payments-assistance-taxes/taxes/tax-credits/business-tax-credits/
+    checked: 2026-12-16
+
+  - name: Keystone Innovation Zone (KIZ) Tax Credit
+    funder: Pennsylvania DCED
+    level: State
+    type: Tax credit
+    amount_text: "Up to $100,000 per year"
+    deadline: 2027-12-01
+    deadline_text: "Applications due December 1 each year"
+    eligibility: "For-profit companies under 8 years old in targeted industries, located inside a Keystone Innovation Zone."
+    summary: "State tax credits for young tech and life-science companies in designated zones (several in Philadelphia)."
+    url: https://www.phila.gov/programs/keystone-innovation-zones/
+    checked: 2026-12-16
+
+  - name: Small Business Advantage Grant
+    funder: Pennsylvania DEP
+    level: State
+    type: Grant
+    amount_text: "Reimburses 50–80% of eligible project costs"
+    deadline: 2027-03-19
+    deadline_text: "Open Sept 11, 2026 – Mar 19, 2027, or until funds run out"
+    eligibility: "Pennsylvania small businesses doing energy-efficiency or pollution-prevention projects."
+    summary: "Common projects: lighting, HVAC, boilers, and equipment upgrades."
+    url: https://www.pa.gov/agencies/dep/programs-and-services/grants-loans-rebates/small-business-ombudsmans-office/small-business-advantage-grant
+    checked: 2026-12-16
+
+  - name: Verizon Small Business Digital Ready Grant
+    funder: Verizon + LISC
+    level: Private
+    type: Grant
+    amount_text: "$10,000"
+    deadline: 2026-12-31
+    deadline_text: "Apply anytime in 2026; 10 winners picked each month"
+    eligibility: "U.S. small businesses; see program rules."
+    summary: "National grant; applications stay eligible for later monthly picks."
+    url: https://www.phila.gov/2023-04-20-latest-grants-programs-and-resources-for-small-businesses/
+    checked: 2026-12-16

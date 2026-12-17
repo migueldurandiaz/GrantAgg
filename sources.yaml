@@ -1,0 +1,96 @@
+# Pages the weekly job reads. To add a source, copy a block and change it.
+#
+#   name      label shown on the site
+#   url       the listing page that links to individual programs
+#   level     City | State | Federal | Private
+#   type      default type when a page doesn't say (Grant, Tax credit, Loan...)
+#   include   a link is kept only if its text or URL contains one of these words
+#   exclude   extra words that rule a link out (on top of login/news/contact etc.)
+#   scope     optional CSS selector for the part of the page with the program links
+#   follow    true = open each program link and extract details
+#             false = only watch the page and flag it when it changes
+#   max_links cap on program pages opened per run
+
+pages:
+  - name: Philadelphia Commerce – Financial support
+    url: https://www.phila.gov/departments/department-of-commerce/for-businesses/financial-support/
+    level: City
+    type: Grant
+    funder: City of Philadelphia, Department of Commerce
+    include: [grant, fund, program, loan, storefront, camera, boost, catalyst, incentive]
+    exclude: [report, spotlight]
+    domains: [www.phila.gov, phila.gov]
+    follow: true
+    max_links: 25
+
+  - name: Philadelphia Revenue – Business tax credits
+    url: https://www.phila.gov/services/payments-assistance-taxes/taxes/tax-credits/business-tax-credits/
+    level: City
+    type: Tax credit
+    funder: City of Philadelphia, Department of Revenue
+    include: [credit, jump-start, jump start]
+    domains: [www.phila.gov, phila.gov]
+    follow: true
+    max_links: 20
+
+  - name: The Merchants Fund
+    url: https://merchantsfund.org/grants/
+    level: City
+    type: Grant
+    funder: The Merchants Fund
+    include: [grant]
+    domains: [merchantsfund.org, www.merchantsfund.org]
+    follow: true
+    max_links: 6
+
+  - name: Philadelphia Business Lending Network
+    url: https://www.phila.gov/programs/philadelphia-business-lending-network/
+    level: City
+    type: Loan
+    follow: false
+
+  - name: Philadelphia – Keystone Innovation Zones
+    url: https://www.phila.gov/programs/keystone-innovation-zones/
+    level: State
+    type: Tax credit
+    follow: false
+
+  - name: PA DCED – Programs and funding
+    url: https://dced.pa.gov/program/
+    level: State
+    type: Grant
+    funder: Pennsylvania DCED
+    include: [/programs/]
+    exclude: [covid, archive]
+    domains: [dced.pa.gov]
+    follow: true
+    max_links: 40
+
+  - name: PA DEP – Small Business Advantage Grant
+    url: https://www.pa.gov/agencies/dep/programs-and-services/grants-loans-rebates/small-business-ombudsmans-office/small-business-advantage-grant
+    level: State
+    type: Grant
+    follow: false
+
+  - name: PA DCED – HDBA microgrants
+    url: https://dced.pa.gov/programs/historically-disadvantaged-business-assistance-program-hdba/
+    level: State
+    type: Grant
+    follow: false
+
+  - name: PA Revenue – Business tax credits list
+    url: https://www.pa.gov/agencies/revenue/business-tax-credits-and-economic-development-programs/business-tax-credits-and-incentives
+    level: State
+    type: Tax credit
+    follow: false
+
+  - name: PA Council on the Arts – Creative Entrepreneur Accelerator
+    url: https://www.pa.gov/agencies/coa/funding/creative-entrepreneur-accelerator
+    level: State
+    type: Grant
+    follow: false
+
+# Federal APIs (built in, no settings needed): Grants.gov and SBIR.gov.
+apis:
+  grants_gov: true
+  sbir: true
