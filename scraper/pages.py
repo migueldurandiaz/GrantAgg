@@ -41,14 +41,23 @@ def _matches(text: str, words: list[str]) -> bool:
 
 
 def find_program_links(html: str, base_url: str, src: dict) -> list[tuple[str, str]]:
-    soup = BeautifulSoup(html, "html.parser")
-    main = _main(soup, src.get("scope"))
+    links = _collect_links(_main(BeautifulSoup(html, "html.parser"), src.get("scope")), base_url, src)
+    if not links:
+        # Some pages build their list with JavaScript, or keep it in a sidebar menu.
+        # Fall back to links anywhere on the page that sit *under* this page's URL.
+        prefix = base_url.rstrip("/") + "/"
+        everything = BeautifulSoup(html, "html.parser")
+        links = [(t, h) for t, h in _collect_links(everything, base_url, src, use_include=False) if h.startswith(prefix)]
+    return links[: int(src.get("max_links", 25))]
+
+
+def _collect_links(container, base_url: str, src: dict, use_include: bool = True) -> list[tuple[str, str]]:
     include = src.get("include") or DEFAULT_INCLUDE
     exclude = DEFAULT_EXCLUDE + (src.get("exclude") or [])
     domains = set(src.get("domains") or [urlparse(base_url).netloc])
 
     links, seen = [], set()
-    for a in main.find_all("a", href=True):
+    for a in container.find_all("a", href=True):
         text = clean(a.get_text(" "))
         href = urljoin(base_url, a["href"]).split("#")[0]
         if not text or not (4 <= len(text) <= 140):
@@ -60,11 +69,11 @@ def find_program_links(html: str, base_url: str, src: dict) -> list[tuple[str, s
         if href.lower().endswith((".jpg", ".png", ".gif", ".zip")):
             continue
         haystack = f"{text} {href}"
-        if not _matches(haystack, include) or _matches(text, exclude):
+        if (use_include and not _matches(haystack, include)) or _matches(text, exclude):
             continue
         seen.add(href)
         links.append((text, href))
-    return links[: int(src.get("max_links", 25))]
+    return links
 
 
 def guess_type(text: str, default: str) -> str:
@@ -98,26 +107,36 @@ def pick_eligibility(text: str) -> str:
     return clean(best)
 
 
+GENERIC_TITLES = {"city of philadelphia", "home", "programs", "grants", "department of community & economic development"}
+
+
+def pick_title(candidates: list[str], src: dict) -> str:
+    """First real program name: skips site names like 'City of Philadelphia' and strips ' | Site' suffixes."""
+    generic = GENERIC_TITLES | {s.lower() for s in src.get("generic_titles", [])}
+    for c in candidates:
+        c = clean(c.split(" | ")[0])
+        if c and len(c) <= 140 and c.lower() not in generic:
+            return c
+    return clean(candidates[-1])
+
+
 def parse_program_page(html: str, url: str, link_text: str, src: dict) -> dict:
     soup = BeautifulSoup(html, "html.parser")
-    h1 = soup.find("h1")
-    title = clean(h1.get_text(" ")) if h1 else link_text
-    if not title or len(title) > 140:
-        title = link_text
+    og = soup.find("meta", property="og:title")
+    og_title = og.get("content", "") if og else ""
     main = _main(soup, src.get("detail_scope"))
+    h1 = main.find("h1")
+    title = pick_title([clean(h1.get_text(" ")) if h1 else "", og_title, link_text], src)
     text = clean(main.get_text(" "))
 
-    summary = ""
-    for p in main.find_all("p"):
-        t = clean(p.get_text(" "))
-        if len(t) >= 80:
-            summary = t
-            break
+    blocks = [clean(el.get_text(" ")) for el in main.find_all(["p", "li", "td", "h2", "h3"])]
+    blocks = [b for b in blocks if b]
 
-    elig = pick_eligibility(text)
-
-    deadline, deadline_text = find_deadline(text)
-    amount_text = amount_sentence(text)
+    summary = next((b for b in blocks if len(b) >= 80 and "$" not in b[:40]), "")
+    elig = pick_eligibility(" ".join(b if b.endswith((".", "!", "?")) else b + "." for b in blocks) or text)
+    deadline, deadline_text = find_deadline(" ".join(b if b.endswith((".", "!", "?")) else b + "." for b in blocks) or text)
+    # look for money one paragraph/bullet at a time, so headings don't run into it
+    amount_text = next((amount_sentence(b if b.endswith(".") else b + ".") for b in blocks if "$" in b), "")
 
     return program(
         name=title,

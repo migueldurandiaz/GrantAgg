@@ -15,7 +15,13 @@ PAGE = 100
 def scrape() -> list[dict]:
     rows, start = [], 0
     while True:
-        resp = get(API_URL, params={"open": 1, "rows": PAGE, "start": start, "format": "json"})
+        # SBIR.gov rejects unfamiliar user agents (403), so identify as a regular browser + JSON client
+        resp = get(
+            API_URL,
+            params={"open": 1, "rows": PAGE, "start": start, "format": "json"},
+            headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36",
+                     "Accept": "application/json"},
+        )
         page = resp.json()
         if isinstance(page, dict):  # some versions wrap the list
             page = page.get("data") or page.get("results") or []

@@ -160,5 +160,30 @@ class Merge(unittest.TestCase):
         self.assertEqual(status[0]["status"], "failed")
 
 
+class RealWorldFixes(unittest.TestCase):
+    def test_generic_site_title_skipped(self):
+        html = """<html><head><meta property="og:title" content="Storefront Improvement Program | Programs | City of Philadelphia"></head>
+        <body><header><h1>City of Philadelphia</h1></header><main><h2>About</h2>
+        <p>Storefront Improvement Program</p><ul><li>Get up to $15,000 in matching funds for your storefront.</li></ul></main></body></html>"""
+        p = pages.parse_program_page(html, "https://www.phila.gov/programs/sip/", "Storefront", SRC)
+        self.assertEqual(p["name"], "Storefront Improvement Program")
+        self.assertEqual(p["amount_max"], 15000)
+        self.assertTrue(p["amount_text"].startswith("Get up to"))
+
+    def test_child_link_fallback(self):
+        base = "https://www.phila.gov/services/tax-credits/business-tax-credits/"
+        html = f"""<html><body><nav><a href="{base}job-creation-tax-credit/">Job Creation Tax Credit</a>
+        <a href="https://www.phila.gov/services/tax-credits/resident-tax-credits/eitc/">EITC</a></nav>
+        <main><div id="app"></div></main></body></html>"""
+        src = dict(SRC, url=base, include=["credit"])
+        links = pages.find_program_links(html, base, src)
+        self.assertEqual([u for _, u in links], [base + "job-creation-tax-credit/"])
+
+    def test_grants_gov_skips_research_grants(self):
+        self.assertFalse(grants_gov.is_relevant({"title": "Cancer Trials (R01 Clinical Trial Required)", "agencyCode": "HHS-NIH11"}))
+        self.assertFalse(grants_gov.is_relevant({"title": "Something (R21)", "agencyCode": "DOE"}))
+        self.assertTrue(grants_gov.is_relevant({"title": "Rural Business Development Grants", "agencyCode": "USDA-RBCS"}))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -14,7 +14,7 @@ FETCH_URL = "https://api.grants.gov/v1/api/fetchOpportunity"
 # Grants.gov eligibility codes: 23 = Small businesses,
 # 22 = For-profit organizations other than small businesses.
 ELIGIBILITIES = "23|22"
-MAX_RESULTS = 200
+MAX_RESULTS = 600  # before filtering out research grants
 MAX_DETAIL_LOOKUPS = 60  # fetchOpportunity calls per run (for amounts/eligibility)
 
 
@@ -55,9 +55,27 @@ def _money(value) -> float | None:
         return None
 
 
+import re
+
+# University-style research grants technically allow for-profits but don't fit SBDC clients.
+SKIP_AGENCY_PREFIXES = ("HHS-NIH",)
+SKIP_TITLE = re.compile(
+    r"\((?:R|U|K|P|F|T|S|G|D)\d{2}\b|clinical trial|fellowship|cooperative agreement for (?:research|training)"
+    r"|graduate|postdoctoral|dissertation|research centers?",
+    re.I,
+)
+
+
+def is_relevant(hit: dict) -> bool:
+    agency = (hit.get("agencyCode") or hit.get("agency") or "").upper()
+    if agency.startswith(SKIP_AGENCY_PREFIXES) or "National Institutes of Health" in (hit.get("agencyName") or ""):
+        return False
+    return not SKIP_TITLE.search(hit.get("title") or "")
+
+
 def scrape() -> list[dict]:
     results = []
-    for i, hit in enumerate(_search()):
+    for i, hit in enumerate(h for h in _search() if is_relevant(h)):
         opp_id = hit.get("id")
         syn = _details(opp_id) if i < MAX_DETAIL_LOOKUPS else {}
         floor, ceiling = _money(syn.get("awardFloor")), _money(syn.get("awardCeiling"))
