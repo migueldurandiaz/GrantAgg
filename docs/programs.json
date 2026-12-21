@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T03:38:13Z",
+ "generated_at": "2026-12-21T20:04:34Z",
  "count": 109,
  "sources": [
   {
@@ -9,7 +9,7 @@
    "status": "ok",
    "count": 10,
    "fingerprint": "6f50be59b59735b7a2400b589c3e1ed65dec94ff",
-   "last_ok": "2026-12-17",
+   "last_ok": "2026-12-21",
    "last_changed": null,
    "error": null
   },
@@ -20,7 +20,7 @@
    "status": "ok",
    "count": 9,
    "fingerprint": "683d61a13d364b32a2a5d1d9bfbc310042efb8b9",
-   "last_ok": "2026-12-17",
+   "last_ok": "2026-12-21",
    "last_changed": null,
    "error": null
   },
@@ -30,9 +30,9 @@
    "level": "City",
    "status": "ok",
    "count": 1,
-   "fingerprint": "cf03b8975da3c6cd4534cbc35de78b676472b3de",
-   "last_ok": "2026-12-17",
-   "last_changed": null,
+   "fingerprint": "0778e2343ff3036e71fcf17dade8e03a5866ce6d",
+   "last_ok": "2026-12-21",
+   "last_changed": "2026-12-21",
    "error": null
   },
   {
@@ -42,7 +42,7 @@
    "status": "ok",
    "count": 0,
    "fingerprint": "e5e421256e4bbf67c809054ba09e146bfa201dc3",
-   "last_ok": "2026-12-17",
+   "last_ok": "2026-12-21",
    "last_changed": null,
    "error": null
   },
@@ -53,7 +53,7 @@
    "status": "ok",
    "count": 0,
    "fingerprint": "074f6a862c5edacf7136c7705d929d1917bea04e",
-   "last_ok": "2026-12-17",
+   "last_ok": "2026-12-21",
    "last_changed": null,
    "error": null
   },
@@ -64,7 +64,7 @@
    "status": "ok",
    "count": 1,
    "fingerprint": "552187e9d1805d397efbc9b65e8f3150b880085c",
-   "last_ok": "2026-12-17",
+   "last_ok": "2026-12-21",
    "last_changed": null,
    "error": null
   },
@@ -75,7 +75,7 @@
    "status": "ok",
    "count": 0,
    "fingerprint": "51533d9216be8cc17e5714e96b6c43dd99e3e497",
-   "last_ok": "2026-12-17",
+   "last_ok": "2026-12-21",
    "last_changed": null,
    "error": null
   },
@@ -86,7 +86,7 @@
    "status": "ok",
    "count": 0,
    "fingerprint": "6498ce8e9cddd5b1f9e3098450fef0dffe98994a",
-   "last_ok": "2026-12-17",
+   "last_ok": "2026-12-21",
    "last_changed": null,
    "error": null
   },
@@ -97,7 +97,7 @@
    "status": "ok",
    "count": 0,
    "fingerprint": "aa2689008564d07af2a838a12856a82e526d3444",
-   "last_ok": "2026-12-17",
+   "last_ok": "2026-12-21",
    "last_changed": null,
    "error": null
   },
@@ -108,7 +108,7 @@
    "status": "ok",
    "count": 0,
    "fingerprint": "aa21562d774309ed52c8a2075d39bd71b497402c",
-   "last_ok": "2026-12-17",
+   "last_ok": "2026-12-21",
    "last_changed": null,
    "error": null
   },
@@ -119,7 +119,7 @@
    "status": "ok",
    "count": 80,
    "fingerprint": null,
-   "last_ok": "2026-12-17",
+   "last_ok": "2026-12-21",
    "last_changed": null,
    "error": null
   },
@@ -173,7 +173,7 @@
    "url": "https://www.grants.gov/search-results-detail/363546",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Open"
@@ -215,7 +215,7 @@
    "url": "https://www.grants.gov/search-results-detail/363692",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Open"
@@ -236,7 +236,7 @@
    "url": "https://www.grants.gov/search-results-detail/358100",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Open"
@@ -257,7 +257,7 @@
    "url": "https://www.grants.gov/search-results-detail/363833",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Open"
@@ -278,7 +278,7 @@
    "url": "https://www.grants.gov/search-results-detail/363971",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Open"
@@ -299,7 +299,7 @@
    "url": "https://www.grants.gov/search-results-detail/363972",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Open"
@@ -362,7 +362,7 @@
    "url": "https://www.grants.gov/search-results-detail/332894",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Open"
@@ -383,7 +383,7 @@
    "url": "https://www.grants.gov/search-results-detail/361822",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Open"
@@ -425,7 +425,7 @@
    "url": "https://www.grants.gov/search-results-detail/362034",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Open"
@@ -446,7 +446,7 @@
    "url": "https://www.grants.gov/search-results-detail/364099",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Open"
@@ -467,7 +467,7 @@
    "url": "https://www.grants.gov/search-results-detail/364069",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Open"
@@ -488,7 +488,7 @@
    "url": "https://www.grants.gov/search-results-detail/352845",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Open"
@@ -509,7 +509,7 @@
    "url": "https://dced.pa.gov/programs/abandoned-mine-drainage-abatement-treatment-program-amdatp/",
    "source": "PA DCED – Programs and funding",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Rolling / check"
@@ -572,7 +572,7 @@
    "url": "https://www.phila.gov/programs/commercial-real-estate-acquisition-loan-creal-program/",
    "source": "Philadelphia Commerce – Financial support",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Rolling / check"
@@ -593,7 +593,7 @@
    "url": "https://merchantsfund.org/grants/emergency-grants/",
    "source": "The Merchants Fund",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Rolling / check"
@@ -614,7 +614,7 @@
    "url": "https://www.phila.gov/programs/fair-chance-hiring-initiative/",
    "source": "Philadelphia Commerce – Financial support",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Rolling / check"
@@ -635,7 +635,7 @@
    "url": "https://www.phila.gov/services/payments-assistance-taxes/taxes/tax-credits/business-tax-credits/green-roof-tax-credit/",
    "source": "Philadelphia Revenue – Business tax credits",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Rolling / check"
@@ -656,7 +656,7 @@
    "url": "https://www.phila.gov/services/payments-assistance-taxes/taxes/tax-credits/business-tax-credits/healthy-beverages-tax-credit/",
    "source": "Philadelphia Revenue – Business tax credits",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Rolling / check"
@@ -677,7 +677,7 @@
    "url": "https://www.phila.gov/programs/ida-business-assistance-program/",
    "source": "Philadelphia Commerce – Financial support",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Rolling / check"
@@ -698,7 +698,7 @@
    "url": "https://www.phila.gov/programs/instore-forgivable-loan-program/",
    "source": "Philadelphia Commerce – Financial support",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Rolling / check"
@@ -719,7 +719,7 @@
    "url": "https://www.phila.gov/services/payments-assistance-taxes/taxes/tax-credits/business-tax-credits/job-creation-tax-credit/",
    "source": "Philadelphia Revenue – Business tax credits",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Rolling / check"
@@ -782,7 +782,7 @@
    "url": "https://www.phila.gov/services/payments-assistance-taxes/taxes/tax-credits/business-tax-credits/jump-start-philly/",
    "source": "Philadelphia Revenue – Business tax credits",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Rolling / check"
@@ -803,7 +803,7 @@
    "url": "https://www.phila.gov/services/payments-assistance-taxes/taxes/tax-credits/business-tax-credits/keystone-opportunity-zone-tax-credit/",
    "source": "Philadelphia Revenue – Business tax credits",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Rolling / check"
@@ -824,7 +824,7 @@
    "url": "https://www.phila.gov/programs/liberty-bell-safe-certification-program/",
    "source": "Philadelphia Commerce – Financial support",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Rolling / check"
@@ -845,7 +845,7 @@
    "url": "https://www.phila.gov/services/payments-assistance-taxes/taxes/tax-credits/business-tax-credits/life-partner-and-transgender-care-health-benefits-tax-credits/",
    "source": "Philadelphia Revenue – Business tax credits",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Rolling / check"
@@ -887,7 +887,7 @@
    "url": "https://www.phila.gov/programs/philadelphia-business-lending-network/",
    "source": "Philadelphia Commerce – Financial support",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Rolling / check"
@@ -950,7 +950,7 @@
    "url": "https://www.grants.gov/search-results-detail/280970",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Rolling / check"
@@ -971,7 +971,7 @@
    "url": "https://www.grants.gov/search-results-detail/280932",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Rolling / check"
@@ -992,7 +992,7 @@
    "url": "https://www.grants.gov/search-results-detail/310029",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Rolling / check"
@@ -1055,7 +1055,7 @@
    "url": "https://www.phila.gov/programs/the-catalyst-fund/",
    "source": "Philadelphia Commerce – Financial support",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Rolling / check"
@@ -1076,7 +1076,7 @@
    "url": "https://www.grants.gov/search-results-detail/364359",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1097,7 +1097,7 @@
    "url": "https://www.grants.gov/search-results-detail/363697",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1118,7 +1118,7 @@
    "url": "https://www.grants.gov/search-results-detail/357261",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1139,7 +1139,7 @@
    "url": "https://www.grants.gov/search-results-detail/363968",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1160,7 +1160,7 @@
    "url": "https://www.grants.gov/search-results-detail/363055",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1181,7 +1181,7 @@
    "url": "https://www.grants.gov/search-results-detail/363969",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1202,7 +1202,7 @@
    "url": "https://www.grants.gov/search-results-detail/361997",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1223,7 +1223,7 @@
    "url": "https://www.grants.gov/search-results-detail/364055",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1244,7 +1244,7 @@
    "url": "https://www.grants.gov/search-results-detail/351254",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1265,7 +1265,7 @@
    "url": "https://www.grants.gov/search-results-detail/363329",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1286,7 +1286,7 @@
    "url": "https://www.grants.gov/search-results-detail/363153",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1307,7 +1307,7 @@
    "url": "https://www.grants.gov/search-results-detail/356050",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1328,7 +1328,7 @@
    "url": "https://www.grants.gov/search-results-detail/363448",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1349,7 +1349,7 @@
    "url": "https://www.grants.gov/search-results-detail/347925",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1370,7 +1370,7 @@
    "url": "https://www.grants.gov/search-results-detail/363389",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1391,7 +1391,7 @@
    "url": "https://www.grants.gov/search-results-detail/363323",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1412,7 +1412,7 @@
    "url": "https://www.grants.gov/search-results-detail/364022",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1433,7 +1433,7 @@
    "url": "https://www.grants.gov/search-results-detail/363332",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1454,7 +1454,7 @@
    "url": "https://www.grants.gov/search-results-detail/353012",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1475,7 +1475,7 @@
    "url": "https://www.grants.gov/search-results-detail/363342",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1496,7 +1496,7 @@
    "url": "https://www.grants.gov/search-results-detail/341723",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1517,15 +1517,15 @@
    "url": "https://www.grants.gov/search-results-detail/363413",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
   },
   {
-   "id": "grantsgov-363392",
-   "name": "Fiscal Year 2027 Regional Nutrition Hubs",
-   "funder": "Health Resources and Services Administration",
+   "id": "grantsgov-363791",
+   "name": "Head Start/Early Head Grants in Multiple States",
+   "funder": "Administration for Children and Families - OHS",
    "level": "Federal",
    "type": "Grant",
    "summary": "",
@@ -1535,11 +1535,11 @@
    "amount_max": null,
    "deadline": null,
    "deadline_text": "Forecasted",
-   "url": "https://www.grants.gov/search-results-detail/363392",
+   "url": "https://www.grants.gov/search-results-detail/363791",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
-   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
+   "first_seen": "2026-12-21",
    "is_new": true,
    "status": "Upcoming"
   },
@@ -1559,7 +1559,7 @@
    "url": "https://www.grants.gov/search-results-detail/363845",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1580,7 +1580,7 @@
    "url": "https://www.grants.gov/search-results-detail/363360",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1601,7 +1601,7 @@
    "url": "https://www.grants.gov/search-results-detail/363343",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1622,7 +1622,7 @@
    "url": "https://www.grants.gov/search-results-detail/363511",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1643,7 +1643,7 @@
    "url": "https://www.grants.gov/search-results-detail/363512",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1664,7 +1664,7 @@
    "url": "https://www.grants.gov/search-results-detail/359991",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1685,7 +1685,7 @@
    "url": "https://www.grants.gov/search-results-detail/363748",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1706,7 +1706,7 @@
    "url": "https://www.grants.gov/search-results-detail/336506",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1727,7 +1727,7 @@
    "url": "https://www.grants.gov/search-results-detail/363313",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1748,7 +1748,7 @@
    "url": "https://www.grants.gov/search-results-detail/356975",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1769,7 +1769,7 @@
    "url": "https://www.grants.gov/search-results-detail/363978",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1790,7 +1790,7 @@
    "url": "https://www.grants.gov/search-results-detail/355936",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1811,7 +1811,7 @@
    "url": "https://www.grants.gov/search-results-detail/363142",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1832,7 +1832,7 @@
    "url": "https://www.grants.gov/search-results-detail/360223",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1853,7 +1853,7 @@
    "url": "https://www.grants.gov/search-results-detail/363309",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1874,7 +1874,7 @@
    "url": "https://www.grants.gov/search-results-detail/355831",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1895,7 +1895,7 @@
    "url": "https://www.grants.gov/search-results-detail/363141",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1916,7 +1916,7 @@
    "url": "https://www.grants.gov/search-results-detail/363986",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1937,7 +1937,7 @@
    "url": "https://www.grants.gov/search-results-detail/363592",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1958,7 +1958,7 @@
    "url": "https://www.grants.gov/search-results-detail/363577",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -1979,7 +1979,7 @@
    "url": "https://www.grants.gov/search-results-detail/342810",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2000,7 +2000,7 @@
    "url": "https://www.grants.gov/search-results-detail/363137",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2021,7 +2021,7 @@
    "url": "https://www.grants.gov/search-results-detail/363147",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2042,7 +2042,7 @@
    "url": "https://www.grants.gov/search-results-detail/363600",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2063,7 +2063,7 @@
    "url": "https://www.grants.gov/search-results-detail/363581",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2084,7 +2084,7 @@
    "url": "https://www.grants.gov/search-results-detail/363580",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2105,7 +2105,7 @@
    "url": "https://www.grants.gov/search-results-detail/363509",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2126,7 +2126,7 @@
    "url": "https://www.grants.gov/search-results-detail/363582",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2147,7 +2147,7 @@
    "url": "https://www.grants.gov/search-results-detail/363508",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2168,7 +2168,7 @@
    "url": "https://www.grants.gov/search-results-detail/363166",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2189,7 +2189,7 @@
    "url": "https://www.grants.gov/search-results-detail/363415",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2210,7 +2210,7 @@
    "url": "https://www.grants.gov/search-results-detail/363966",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2231,7 +2231,7 @@
    "url": "https://www.grants.gov/search-results-detail/363967",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2252,7 +2252,7 @@
    "url": "https://www.grants.gov/search-results-detail/363330",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2273,7 +2273,7 @@
    "url": "https://www.grants.gov/search-results-detail/363310",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2294,7 +2294,7 @@
    "url": "https://www.grants.gov/search-results-detail/356046",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2315,7 +2315,7 @@
    "url": "https://www.grants.gov/search-results-detail/363782",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2336,7 +2336,7 @@
    "url": "https://www.grants.gov/search-results-detail/363625",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2357,7 +2357,7 @@
    "url": "https://www.grants.gov/search-results-detail/363277",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2378,7 +2378,7 @@
    "url": "https://www.grants.gov/search-results-detail/363356",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2399,7 +2399,7 @@
    "url": "https://www.grants.gov/search-results-detail/364232",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
@@ -2420,7 +2420,7 @@
    "url": "https://www.grants.gov/search-results-detail/363970",
    "source": "Grants.gov",
    "verified": false,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "first_seen": "2026-12-17",
    "is_new": true,
    "status": "Upcoming"
